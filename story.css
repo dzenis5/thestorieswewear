@@ -1,0 +1,306 @@
+body {
+  background-color: rgb(0, 0, 0);
+  font-family: 'Redaction 70', sans-serif;
+  cursor: url('assets/cursorw.png'), auto;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+    cursor: url('assets/cursorw.png'), auto;
+    background-color: rgba(0, 0, 0, 0.603);
+    border: none;
+    border-radius: 50%;
+    font-family: 'Redaction 70', sans-serif;
+    font-size: 64px;
+    font-weight: italic;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 7vh;
+    padding: 20px;
+    z-index: 2;
+}
+
+.title:hover {
+    box-shadow: 0 0 20px 2px rgb(255, 255, 255);
+    transition: transform 0.3s ease;
+}
+
+.title:active {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+
+.belt {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+  z-index: -1;
+  margin-left: 12vh;
+  margin-top: -25vh;
+}
+
+.group{
+  width:250px;
+  height: auto;
+  position: relative;
+}
+
+.belt img {
+  width: 250px;
+  height: auto;
+  left: 0;
+  top: 0;
+  margin-bottom: -5px;
+}
+
+.text {
+  margin-top: 0vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.text p{
+  position: fixed;
+  max-width: 100vh;
+  padding: 20px;
+  text-align: center;
+  border: none;
+  font-size: 18px;
+  background-color: rgba(0, 0, 0, 0.459);
+  color: white;
+  border-radius: 20%;
+}
+
+.moon {
+  z-index: 2;
+}
+
+.moonw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.m{
+  opacity: 0;
+}
+
+.moon:hover {
+  opacity: 0;
+}
+
+body:has(.moon:hover) .m {
+  opacity: 1;
+}
+
+body:has(.moon:hover) .int {
+  opacity: 0;
+}
+
+.well {
+  z-index: 2;
+}
+
+.wellw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1; 
+}
+
+.w{
+  opacity: 0;
+}
+
+.well:hover {
+  opacity: 0;
+}
+
+body:has(.well:hover) .w {
+  opacity: 1;
+}
+
+body:has(.well:hover) .int {
+  opacity: 0;
+}
+
+.sheep {
+  z-index: 2;
+}
+
+.sheepw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.sh{
+  opacity: 0;
+}
+
+.sheep:hover {
+  opacity: 0;
+}
+
+body:has(.sheep:hover) .sh {
+  opacity: 1;
+}
+
+body:has(.sheep:hover) .int {
+  opacity: 0;
+}
+
+.bigsheep {
+  z-index: 2;
+}
+
+.bigsheepw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.bs{
+  opacity: 0;
+}
+
+.bigsheep:hover {
+  opacity: 0;
+}
+
+body:has(.bigsheep:hover) .bs {
+  opacity: 1;
+}
+
+body:has(.bigsheep:hover) .int {
+  opacity: 0;
+}
+
+.giant {
+  z-index: 2;
+}
+
+.giantw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.g{
+  opacity: 0;
+}
+
+.giant:hover {
+  opacity: 0;
+}
+
+body:has(.giant:hover) .g {
+  opacity: 1;
+}
+
+body:has(.giant:hover) .int {
+  opacity: 0;
+}
+
+.snake {
+  z-index: 2;
+}
+
+.snakew{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.sn{
+  opacity: 0;
+}
+
+.snake:hover {
+  opacity: 0;
+}
+
+body:has(.snake:hover) .sn {
+  opacity: 1;
+}
+
+body:has(.snake:hover) .int {
+  opacity: 0;
+}
+
+.thunder {
+  z-index: 2;
+}
+
+.thunderw{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.th{
+  opacity: 0;
+}
+
+.thunder:hover {
+  opacity: 0;
+}
+
+body:has(.thunder:hover) .th {
+  opacity: 1;
+}
+
+body:has(.thunder:hover) .int {
+  opacity: 0;
+}
+
+.tree {
+  z-index: 2;
+}
+
+.treew{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.tr{
+  opacity: 0;
+}
+
+.tree:hover {
+  opacity: 0;
+}
+
+body:has(.tree:hover) .tr {
+  opacity: 1;
+}
+
+body:has(.tree:hover) .int {
+  opacity: 0;
+}
+
+.moon, .well, .sheep, .bigsheep, .giant, .snake, .thunder, .tree,
+.m, .w, .sh, .bs, .g, .sn, .th, .tr,
+.int {
+  transition: opacity 0.4s ease;
+}
+
